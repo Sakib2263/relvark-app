@@ -12,7 +12,7 @@ One lead AI plans. Free and low-cost AIs do the typing. Tests check every result
 
 [![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-Installer%20%28.exe%29-4263FF?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
 [![Download for Mac](https://img.shields.io/badge/Download%20for%20Mac-Apple%20Silicon%20%28.dmg%29-1D1D1F?style=for-the-badge&logo=apple&logoColor=white)](../../releases/tag/mac-v2026.12.23.6)
-[![Download for Linux](https://img.shields.io/badge/Download%20for%20Linux-AppImage%20or%20.deb-0B9C8C?style=for-the-badge&logo=linux&logoColor=white)](../../releases/tag/linux-v2026.12.28.1)
+[![Download for Linux](https://img.shields.io/badge/Download%20for%20Linux-AppImage%20or%20.deb-0B9C8C?style=for-the-badge&logo=linux&logoColor=white)](../../releases/tag/linux-v2026.12.28.2)
 
 </div>
 
@@ -27,14 +27,13 @@ Relvark turns the AI accounts you have, free ones included, into a team. A stron
 <p align="center"><img alt="What happens to one task: one AI alone stops at its limit; with Relvark a failed test moves the job to the next model until the test passes" src="assets/one-job.svg" width="900"></p>
 
 ## What's new
-**2026.12.28.1, for Windows and Linux** ([all changes](docs/CHANGELOG.md)). The Mac version follows.
+**2026.12.28.2, for Windows and Linux** ([all changes](docs/CHANGELOG.md)). The Mac version follows.
 
-- **Live map across every AI app and chat.** Active chats in Relvark, Antigravity, Claude Code, Codex, and MCP-connected Claude Desktop sessions now appear individually by chat and project and light up **Tools in use** in real time without double-counting background jobs.
+- **Full multi-provider model optimization.** Antigravity **Helium**, **Hydrogen**, **Carbon**, and **Sonnet** are now first-class chat/Chief leads and builders/reviewers alongside **Neon**, **Opus**, and **Argon**. Added native **Claude CLI** (`opus`/`sonnet`/`haiku`), OpenCode Zen free **Nemotron 3.5 Super VL** & **Lightning**, and fair free-tier ranking across Groq, Google AI Studio, OpenRouter, NVIDIA NIM, OVH, UnoRouter, Colab, and Local AI.
+- **Live map across every AI app and chat.** Active chats in Relvark, Antigravity, Claude Code, Codex, and MCP-connected Claude Desktop sessions appear individually by chat and project and light up **Tools in use** in real time without double-counting background jobs.
 - **Smart effort defaults & free-tier guardrails.** Paid plans default to High effort for planning and Medium/Low for building, reviews, and subagents; free plans default to Medium/Low effort with a clear hint to stretch your limits (changeable anytime).
-- **Native Claude CLI worker & reliability upgrades.** Delegate directly to Claude CLI with strict MCP isolation and subscription-safe auth, plus pre-merge worktree undo snapshots, repeat-loop early stop, live `models.env` reload, and general-knowledge support in `ask` jobs.
-- **Connected services in Skills & tools.** Sign in once to Notion, Google Drive, Canva, GitHub, Netlify, and others so every model can use them — including from your phone — with a "Look only" read-only option.
-- **Smarter Chief & safer jobs.** Pick a persistent model and effort per project in the Chief, split one message across multiple projects, cancel runaway subprocesses cleanly, lock read-only jobs on Linux/WSL from modifying files, and start Google Colab sessions in ~5 minutes.
-- **Previous milestone (2026.12.25.3–.6):** Browser beside the chat, Chat & Build modes, live in-turn approvals, plain `.md` skills, persistent per-project chat history, and standalone Linux AppImage (`.zsync` updates) + `.deb`.
+- **Reliability & safety upgrades.** Pre-merge worktree undo snapshots, repeat-loop early stop, live `models.env` reload, general-knowledge support in `ask` jobs, and read-only folder locking on Linux/WSL.
+- **Connected services & smarter Chief.** Sign in once to Notion, Google Drive, Canva, GitHub, Netlify, and others (with a "Look only" mode); keep model & effort per project in the Chief, split one message across multiple projects, and start Google Colab sessions in ~5 minutes.
 
 ## Who it's for
 | Good fit | Why |
@@ -210,7 +209,7 @@ The previous version stays on the Releases page if you ever need to go back. Uni
 
 **Updates come by themselves.** Relvark looks for a new version every few hours, checks the download, and installs it when no job or chat is running. You can turn that off in Settings and press **Update** yourself. Keys, chats and projects stay.
 
-**Linux (64-bit PC, from 2018 or newer, such as Ubuntu 20.04, Debian 10 or Fedora 29):** download the **AppImage** from the [Linux release](../../releases/tag/linux-v2026.12.28.1).
+**Linux (64-bit PC, from 2018 or newer, such as Ubuntu 20.04, Debian 10 or Fedora 29):** download the **AppImage** from the [Linux release](../../releases/tag/linux-v2026.12.28.2).
 
 1. Allow it to run: right-click > **Properties**, or `chmod +x Relvark-*.AppImage`.
 2. Double-click it. Relvark puts itself in your home folder and in the app menu. No password is needed.

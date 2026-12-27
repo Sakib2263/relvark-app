@@ -1,5 +1,11 @@
 # What's new
 
+## 2026.12.28.2 — December 28, 2026
+
+- **Improved:** **Full multi-provider model coverage.** Added Antigravity **Helium**, **Hydrogen**, **Carbon**, and **Sonnet** as Chat/Chief leads and active build/review/research/vision workers alongside Neon, Opus, and Argon.
+- **Improved:** **Maximum-efficiency routing across all free & paid providers.** Added native `claude:opus`/`sonnet`/`haiku` and OpenCode Zen free **Nemotron 3.5 Super VL** (vision + code) and **Nemotron 3.5 Lightning** (fast mechanical/quick) into task chains, moved inactive paid aliases below live free/core models, and recognized Hydrogen plus all free API providers (Google AI Studio, OpenRouter, NVIDIA NIM, OVH, Cloudflare, Kilo, UnoRouter, Colab) in automatic free-tier ranking.
+- **Improved:** **Claude CLI preflight & Live Map figures.** Preflight skips `claude:*` cleanly in 0 ms when Claude CLI is not installed, and the Live Map gives Helium and Hydrogen their own Gemini-family figures.
+
 ## 2026.12.28.1 — December 28, 2026
 
 - **New:** **Live map tracks every AI app and chat individually.** Active chats in Relvark, Antigravity, Claude Code, Codex, and MCP-connected Claude Desktop sessions appear side by side with their project, model, and live tools without double-counting relay jobs.
