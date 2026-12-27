@@ -35,7 +35,7 @@ relvark --connect all
 # Connect a single app
 relvark --connect cursor
 
-# Verify the MCP server & list all 14 tools
+# Verify the MCP server & list all 18 tools
 relvark-mcp --check
 
 # Print ready-to-paste JSON for any custom MCP client
@@ -54,7 +54,7 @@ Inside your install folder (`%LOCALAPPDATA%\Relvark` by default):
 
 Connecting **Antigravity** (from **Settings -> Connect AI apps**, `relvark --connect antigravity`, or `relvark-mcp --connect antigravity`) installs Relvark as a first-class native **Antigravity Plugin** under `~/.gemini/config/plugins/relvark/` (on Windows + WSL, it automatically installs to your Windows `%USERPROFILE%\.gemini\config\plugins\relvark\` using native Windows Python):
 
-- **MCP Server (`relvark`):** Exposes all 14 tools with `relvark_status`, `relvark_models`, `relvark_submit_job`, `relvark_job`, and `relvark_jobs` eager-loaded for instant Lead orchestration.
+- **MCP Server (`relvark`):** Exposes all 18 tools (including `relvark_chief`, `relvark_browser`, `relvark_services`, `relvark_service_use`, and `effort` routing on `relvark_submit_job`) with `relvark_status`, `relvark_models`, `relvark_submit_job`, `relvark_job`, and `relvark_jobs` eager-loaded for instant Lead orchestration, plus live session heartbeats for the Live Map.
 - **Lead Rules (`rules/AGENTS.md`) & Skill (`skills/relvark-lead/SKILL.md`):** Teaches Antigravity models how to inspect live workers (`relvark_models`), route tasks by kind or explicit provider (`codex`, `claude`, `opencode:free2`, `opencode:local`, `ask:home`, `ask:groq`), isolate edits (`isolate: true`), poll in batches (`relvark_job(ids=[...])`), and call Local AI, ComfyUI SDXL, and web search directly.
 - **Clean Toggle:** Manage or toggle the entire bundle as a single plugin inside Antigravity's **Customizations / Plugins** panel.
 

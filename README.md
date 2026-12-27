@@ -12,7 +12,7 @@ One lead AI plans. Free and low-cost AIs do the typing. Tests check every result
 
 [![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-Installer%20%28.exe%29-4263FF?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
 [![Download for Mac](https://img.shields.io/badge/Download%20for%20Mac-Apple%20Silicon%20%28.dmg%29-1D1D1F?style=for-the-badge&logo=apple&logoColor=white)](../../releases/tag/mac-v2026.12.23.6)
-[![Download for Linux](https://img.shields.io/badge/Download%20for%20Linux-AppImage%20or%20.deb-0B9C8C?style=for-the-badge&logo=linux&logoColor=white)](../../releases/tag/linux-v2026.12.25.6)
+[![Download for Linux](https://img.shields.io/badge/Download%20for%20Linux-AppImage%20or%20.deb-0B9C8C?style=for-the-badge&logo=linux&logoColor=white)](../../releases/tag/linux-v2026.12.28.1)
 
 </div>
 
@@ -27,14 +27,14 @@ Relvark turns the AI accounts you have, free ones included, into a team. A stron
 <p align="center"><img alt="What happens to one task: one AI alone stops at its limit; with Relvark a failed test moves the job to the next model until the test passes" src="assets/one-job.svg" width="900"></p>
 
 ## What's new
-**2026.12.25.3, for Windows and Linux** ([all changes](docs/CHANGELOG.md)). The Mac version follows.
+**2026.12.28.1, for Windows and Linux** ([all changes](docs/CHANGELOG.md)). The Mac version follows.
 
-- **A browser beside the chat.** You and the model see and use the same real page. It has its own profile. You type passwords yourself, and before the model sends, buys or deletes something it asks you.
-- **Chat and Build.** Chat talks and plans, and asks before it builds. Build does the work, tests it, and asks while it works.
-- **The Chief.** One chat for all your projects: it knows where things are and sends work to the right one. A live map shows who works on what.
-- **Your own skills.** Drop a plain `.md` file in a chat, and every model uses it when it fits.
-- **Chats that stay.** They are kept per project, can go along to your other computers, and show how full they are.
-- **Relvark for Linux.** One file for every distribution, or a .deb.
+- **Live map across every AI app and chat.** Active chats in Relvark, Antigravity, Claude Code, Codex, and MCP-connected Claude Desktop sessions now appear individually by chat and project and light up **Tools in use** in real time without double-counting background jobs.
+- **Smart effort defaults & free-tier guardrails.** Paid plans default to High effort for planning and Medium/Low for building, reviews, and subagents; free plans default to Medium/Low effort with a clear hint to stretch your limits (changeable anytime).
+- **Native Claude CLI worker & reliability upgrades.** Delegate directly to Claude CLI with strict MCP isolation and subscription-safe auth, plus pre-merge worktree undo snapshots, repeat-loop early stop, live `models.env` reload, and general-knowledge support in `ask` jobs.
+- **Connected services in Skills & tools.** Sign in once to Notion, Google Drive, Canva, GitHub, Netlify, and others so every model can use them — including from your phone — with a "Look only" read-only option.
+- **Smarter Chief & safer jobs.** Pick a persistent model and effort per project in the Chief, split one message across multiple projects, cancel runaway subprocesses cleanly, lock read-only jobs on Linux/WSL from modifying files, and start Google Colab sessions in ~5 minutes.
+- **Previous milestone (2026.12.25.3–.6):** Browser beside the chat, Chat & Build modes, live in-turn approvals, plain `.md` skills, persistent per-project chat history, and standalone Linux AppImage (`.zsync` updates) + `.deb`.
 
 ## Who it's for
 | Good fit | Why |
@@ -85,10 +85,10 @@ Relvark turns the AI accounts you have, free ones included, into a team. A stron
 |---|---|
 | **Chats and projects** | Chat with Claude, Codex, Antigravity (Gemini) or a local model. **Chat** talks and plans, **Build** does the work and asks while it works. `/` commands, `@file`, attachments, voice typing. Only models that are ready are listed; the rest take you to where you connect them. |
 | **Browser beside the chat** | A real page that you and the model both use, for pages that need clicking or your sign-in, and to try a page the model just built. |
-| **The Chief** | One chat for all projects, with search over them, and a live map of the work. |
-| **Background jobs** | Jobs run side by side. Add a key and Relvark finds the new models by itself. |
-| **Tests that decide** | A model saying "done" is not enough. The test has to pass. |
-| **16 tools for your AI app** | Claude, Codex and the others can send jobs, follow them, check a plan, search the web, use the browser, make images and run local models through Relvark. |
+| **The Chief & Live map** | One chat for all projects with persistent model/effort choices, multi-project messages, and a live map showing every active chat across Relvark, Antigravity, Claude Code, Codex, and MCP-connected Claude Desktop sessions. |
+| **Background jobs** | Jobs run side by side in isolated worktrees with pre-merge undo snapshots, repeat-loop early stop, and native Claude, Codex, Antigravity, OpenCode, Local AI, and Google Colab workers. |
+| **Tests that decide** | A model saying "done" is not enough. The test has to pass. Read-only jobs on Linux/WSL cannot modify your files. |
+| **18 tools for your AI app** | Claude, Codex, Antigravity, and others can send jobs (with effort routing), follow them, check a plan, use connected services (Notion, Drive, Canva, GitHub), search the web, use the browser, make images, and run local models through Relvark. |
 | **Skills** | A skill teaches the AI your way of doing something. Add your own as a plain `.md` file (or a zip) and switch them on or off. The app comes without skills today. |
 | **Local AI** | Suggests models that fit your computer, downloads and runs them, and unloads them when idle. |
 | **Usage and cost** | Limits, tokens, cost and success rate per model and per day, collected all day and kept on your computer. |
@@ -210,7 +210,7 @@ The previous version stays on the Releases page if you ever need to go back. Uni
 
 **Updates come by themselves.** Relvark looks for a new version every few hours, checks the download, and installs it when no job or chat is running. You can turn that off in Settings and press **Update** yourself. Keys, chats and projects stay.
 
-**Linux (64-bit PC, from 2018 or newer, such as Ubuntu 20.04, Debian 10 or Fedora 29):** download the **AppImage** from the [Linux release](../../releases/tag/linux-v2026.12.25.6).
+**Linux (64-bit PC, from 2018 or newer, such as Ubuntu 20.04, Debian 10 or Fedora 29):** download the **AppImage** from the [Linux release](../../releases/tag/linux-v2026.12.28.1).
 
 1. Allow it to run: right-click > **Properties**, or `chmod +x Relvark-*.AppImage`.
 2. Double-click it. Relvark puts itself in your home folder and in the app menu. No password is needed.

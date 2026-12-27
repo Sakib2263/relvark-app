@@ -1,5 +1,16 @@
 # What's new
 
+## 2026.12.28.1 — December 28, 2026
+
+- **New:** **Live map tracks every AI app and chat individually.** Active chats in Relvark, Antigravity, Claude Code, Codex, and MCP-connected Claude Desktop sessions appear side by side with their project, model, and live tools without double-counting relay jobs.
+- **New:** **Smart effort defaults & free-tier guardrails.** Paid plans default to High effort for planning and Medium/Low for building, reviews, and subagents; free plans default to Medium/Low effort with an inline hint to stretch your limits (changeable anytime).
+- **New:** **Native Claude CLI worker** in the relay with strict MCP isolation, subscription-safe auth, and per-task `--effort`.
+- **New:** **Connected services** in Skills & tools: sign in once to Notion, Google Drive, Canva, GitHub, Netlify, and others so every model can use them (including from your phone), with a "Look only" read-only switch.
+- **New:** **Chief model & effort persistence + multi-project messages:** choose a model and effort in the Chief for one message or keep it per project, send one message across several projects, start new projects from one sentence, and inspect the steps behind each answer.
+- **Improved:** Worktree pre-merge undo snapshots and exact conflict file diagnostics, repeat-loop early stop, live `models.env` reload between jobs, AGY burst staggering, and general-knowledge support in `ask` jobs without file attachments.
+- **Improved:** Read-only jobs (reviews, plans, questions) on Linux and WSL can no longer modify project files even via shell commands; Google Colab sessions start in ~5 minutes and recover cleanly on disconnect.
+- **Fixed:** Cancelling or timing out a job also terminates detached child commands; interrupted self-updates finish automatically at the next start; slow local/Colab questions no longer time out at 30 seconds; job list always shows every chat and app newest first.
+
 ## 2026.12.25.6 — December 25, 2026
 
 - **New:** Save & update shows your version, looks for a new one and installs it.
