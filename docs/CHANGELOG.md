@@ -1,5 +1,11 @@
 # What's new
 
+## 2026.12.29.5 — December 29, 2026
+
+- **New:** **Persistent Auto-approve toggle in Relvark Pilot.** Flip **Auto-approve** right in the Pilot header (PC owner only, saved across restarts — never settable by models or phones) to skip confirmation prompts for clicks, opens, sends, deletes, payments, approvals, and close shortcuts while keeping every hard-block active. Turning Auto-approve off cleanly restores confirmations, pauses Drive permission, and resets screenshot consent.
+- **Safer:** Hardened Pilot safety gates: system power and permission dialogs stay blocked even on Enter/Space, Windows Start/Search hosts and Windows key shortcuts stay blocked under Auto-approve, web links pointing to executable files are blocked, MCP untasked actions continue asking for confirmation, and see-only phones cannot raise mode when switching projects.
+- **Fixed:** Root domain (`.com`) URL gate matching so requested sites open cleanly in Pilot, plus compiled desktop helper lookup for macOS and Linux packages.
+
 ## 2026.12.29.4 — December 29, 2026
 
 - **New:** **Relvark Pilot — built-in screen & browser assistant.** Tell Pilot what to do in plain words or hold-to-talk voice (`Ctrl+Space` or mic button) across two clear modes:

@@ -12,7 +12,7 @@ One lead AI plans. Free and low-cost AIs do the typing. Tests check every result
 
 [![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-Installer%20%28.exe%29-4263FF?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
 [![Download for Mac](https://img.shields.io/badge/Download%20for%20Mac-Apple%20Silicon%20%28.dmg%29-1D1D1F?style=for-the-badge&logo=apple&logoColor=white)](../../releases/tag/mac-v2026.12.23.6)
-[![Download for Linux](https://img.shields.io/badge/Download%20for%20Linux-AppImage%20or%20.deb-0B9C8C?style=for-the-badge&logo=linux&logoColor=white)](../../releases/tag/linux-v2026.12.29.4)
+[![Download for Linux](https://img.shields.io/badge/Download%20for%20Linux-AppImage%20or%20.deb-0B9C8C?style=for-the-badge&logo=linux&logoColor=white)](../../releases/tag/linux-v2026.12.29.5)
 
 </div>
 
@@ -27,10 +27,10 @@ Relvark turns the AI accounts you have, free ones included, into a team. A stron
 <p align="center"><img alt="What happens to one task: one AI alone stops at its limit; with Relvark a failed test moves the job to the next model until the test passes" src="assets/one-job.svg" width="900"></p>
 
 ## What's new
-**2026.12.29.4, for Windows and Linux** ([all changes](docs/CHANGELOG.md)). The Mac version follows.
+**2026.12.29.5, for Windows and Linux** ([all changes](docs/CHANGELOG.md)). The Mac version follows.
 
-- **Relvark Pilot (built-in browser & desktop assistant).** Tell Pilot what to do in plain words or hold-to-talk voice (`Ctrl+Space`). Use **Built-in Browser** on Windows and Linux to open and interact with websites **In the background** without taking over your mouse, or **Whole PC Screen** on Windows with **Use my mouse** to open apps and control your real desktop — plus **Preview** (touches nothing) and **Show me** visual overlays.
-- **Safety-first controls & 19 MCP tools.** Hard-blocked on terminals, password managers, secret fields, system Run/Power-User shortcuts, and Relvark's own window (blacked out automatically in screenshots). Confirmations for sends and deletes are on by default, and payments, approvals, close shortcuts, and unrequested external sites always ask. Press **Esc twice** or **Stop** from your PC or Phone anytime. Includes App notes, saved Routines, Six Clocks telemetry, and `relvark_pilot` for connected AI apps.
+- **Relvark Pilot (built-in browser & desktop assistant + persistent Auto-approve).** Tell Pilot what to do in plain words or hold-to-talk voice (`Ctrl+Space`). Use **Built-in Browser** on Windows and Linux to open and interact with websites **In the background** without taking over your mouse, or **Whole PC Screen** on Windows with **Use my mouse** to open apps and control your real desktop — plus **Preview** (touches nothing) and **Show me** visual overlays. Flip **Auto-approve** in the header (PC owner only, saved across restarts) to skip confirmation prompts while keeping hard-blocks intact.
+- **Safety-first controls & 19 MCP tools.** Hard-blocked on terminals, Windows Start/Search and system shortcuts, password managers, secret fields, system power/permission prompts, executable links, and Relvark's own window (blacked out automatically in screenshots). With Auto-approve off (the default), confirmations for sends and deletes are on by default, and payments, approvals, close shortcuts, and unrequested external sites always ask. Press **Esc twice** or **Stop** from your PC or Phone anytime. Includes App notes, saved Routines, Six Clocks telemetry, and `relvark_pilot` for connected AI apps.
 - **Full multi-provider model optimization & Live map.** Antigravity **Helium**, **Hydrogen**, **Carbon**, and **Sonnet** alongside **Neon**, **Opus**, and **Argon**; native **Claude CLI** (`opus`/`sonnet`/`haiku`); OpenCode Zen free **Nemotron 3.5 Super VL** & **Lightning**; smart effort defaults; connected services (Notion, Google Drive, Canva, GitHub, Netlify); and a live map across every active chat and AI app.
 
 ## Who it's for
@@ -207,7 +207,7 @@ The previous version stays on the Releases page if you ever need to go back. Uni
 
 **Updates come by themselves.** Relvark looks for a new version every few hours, checks the download, and installs it when no job or chat is running. You can turn that off in Settings and press **Update** yourself. Keys, chats and projects stay.
 
-**Linux (64-bit PC, from 2018 or newer, such as Ubuntu 20.04, Debian 10 or Fedora 29):** download the **AppImage** from the [Linux release](../../releases/tag/linux-v2026.12.28.2).
+**Linux (64-bit PC, from 2018 or newer, such as Ubuntu 20.04, Debian 10 or Fedora 29):** download the **AppImage** from the [Linux release](../../releases/tag/linux-v2026.12.29.5).
 
 1. Allow it to run: right-click > **Properties**, or `chmod +x Relvark-*.AppImage`.
 2. Double-click it. Relvark puts itself in your home folder and in the app menu. No password is needed.
