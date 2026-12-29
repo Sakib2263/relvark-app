@@ -12,7 +12,7 @@ One lead AI plans. Free and low-cost AIs do the typing. Tests check every result
 
 [![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-Installer%20%28.exe%29-4263FF?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
 [![Download for Mac](https://img.shields.io/badge/Download%20for%20Mac-Apple%20Silicon%20%28.dmg%29-1D1D1F?style=for-the-badge&logo=apple&logoColor=white)](../../releases/tag/mac-v2026.12.23.6)
-[![Download for Linux](https://img.shields.io/badge/Download%20for%20Linux-AppImage%20or%20.deb-0B9C8C?style=for-the-badge&logo=linux&logoColor=white)](../../releases/tag/linux-v2026.12.28.2)
+[![Download for Linux](https://img.shields.io/badge/Download%20for%20Linux-AppImage%20or%20.deb-0B9C8C?style=for-the-badge&logo=linux&logoColor=white)](../../releases/tag/linux-v2026.12.29.4)
 
 </div>
 
@@ -27,13 +27,11 @@ Relvark turns the AI accounts you have, free ones included, into a team. A stron
 <p align="center"><img alt="What happens to one task: one AI alone stops at its limit; with Relvark a failed test moves the job to the next model until the test passes" src="assets/one-job.svg" width="900"></p>
 
 ## What's new
-**2026.12.28.2, for Windows and Linux** ([all changes](docs/CHANGELOG.md)). The Mac version follows.
+**2026.12.29.4, for Windows and Linux** ([all changes](docs/CHANGELOG.md)). The Mac version follows.
 
-- **Full multi-provider model optimization.** Antigravity **Helium**, **Hydrogen**, **Carbon**, and **Sonnet** are now first-class chat/Chief leads and builders/reviewers alongside **Neon**, **Opus**, and **Argon**. Added native **Claude CLI** (`opus`/`sonnet`/`haiku`), OpenCode Zen free **Nemotron 3.5 Super VL** & **Lightning**, and fair free-tier ranking across Groq, Google AI Studio, OpenRouter, NVIDIA NIM, OVH, UnoRouter, Colab, and Local AI.
-- **Live map across every AI app and chat.** Active chats in Relvark, Antigravity, Claude Code, Codex, and MCP-connected Claude Desktop sessions appear individually by chat and project and light up **Tools in use** in real time without double-counting background jobs.
-- **Smart effort defaults & free-tier guardrails.** Paid plans default to High effort for planning and Medium/Low for building, reviews, and subagents; free plans default to Medium/Low effort with a clear hint to stretch your limits (changeable anytime).
-- **Reliability & safety upgrades.** Pre-merge worktree undo snapshots, repeat-loop early stop, live `models.env` reload, general-knowledge support in `ask` jobs, and read-only folder locking on Linux/WSL.
-- **Connected services & smarter Chief.** Sign in once to Notion, Google Drive, Canva, GitHub, Netlify, and others (with a "Look only" mode); keep model & effort per project in the Chief, split one message across multiple projects, and start Google Colab sessions in ~5 minutes.
+- **Relvark Pilot (built-in browser & desktop assistant).** Tell Pilot what to do in plain words or hold-to-talk voice (`Ctrl+Space`). Use **Built-in Browser** on Windows and Linux to open and interact with websites **In the background** without taking over your mouse, or **Whole PC Screen** on Windows with **Use my mouse** to open apps and control your real desktop — plus **Preview** (touches nothing) and **Show me** visual overlays.
+- **Safety-first controls & 19 MCP tools.** Hard-blocked on terminals, password managers, secret fields, system Run/Power-User shortcuts, and Relvark's own window (blacked out automatically in screenshots). Confirmations for sends and deletes are on by default, and payments, approvals, close shortcuts, and unrequested external sites always ask. Press **Esc twice** or **Stop** from your PC or Phone anytime. Includes App notes, saved Routines, Six Clocks telemetry, and `relvark_pilot` for connected AI apps.
+- **Full multi-provider model optimization & Live map.** Antigravity **Helium**, **Hydrogen**, **Carbon**, and **Sonnet** alongside **Neon**, **Opus**, and **Argon**; native **Claude CLI** (`opus`/`sonnet`/`haiku`); OpenCode Zen free **Nemotron 3.5 Super VL** & **Lightning**; smart effort defaults; connected services (Notion, Google Drive, Canva, GitHub, Netlify); and a live map across every active chat and AI app.
 
 ## Who it's for
 | Good fit | Why |
@@ -87,7 +85,7 @@ Relvark turns the AI accounts you have, free ones included, into a team. A stron
 | **The Chief & Live map** | One chat for all projects with persistent model/effort choices, multi-project messages, and a live map showing every active chat across Relvark, Antigravity, Claude Code, Codex, and MCP-connected Claude Desktop sessions. |
 | **Background jobs** | Jobs run side by side in isolated worktrees with pre-merge undo snapshots, repeat-loop early stop, and native Claude, Codex, Antigravity, OpenCode, Local AI, and Google Colab workers. |
 | **Tests that decide** | A model saying "done" is not enough. The test has to pass. Read-only jobs on Linux/WSL cannot modify your files. |
-| **18 tools for your AI app** | Claude, Codex, Antigravity, and others can send jobs (with effort routing), follow them, check a plan, use connected services (Notion, Drive, Canva, GitHub), search the web, use the browser, make images, and run local models through Relvark. |
+| **19 tools for your AI app** | Claude, Codex, Antigravity, and others can send jobs (with effort routing), follow them, check a plan, use connected services (Notion, Drive, Canva, GitHub), search the web, use the browser and Pilot, make images, and run local models through Relvark. |
 | **Skills** | A skill teaches the AI your way of doing something. Add your own as a plain `.md` file (or a zip) and switch them on or off. The app comes without skills today. |
 | **Local AI** | Suggests models that fit your computer, downloads and runs them, and unloads them when idle. |
 | **Usage and cost** | Limits, tokens, cost and success rate per model and per day, collected all day and kept on your computer. |

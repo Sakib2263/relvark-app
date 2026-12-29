@@ -1,5 +1,13 @@
 # What's new
 
+## 2026.12.29.4 — December 29, 2026
+
+- **New:** **Relvark Pilot — built-in screen & browser assistant.** Tell Pilot what to do in plain words or hold-to-talk voice (`Ctrl+Space` or mic button) across two clear modes:
+  - **Built-in Browser** (Windows & Linux): Pilot's own Chrome window for websites, working **In the background** without taking over your mouse, plus **Preview** (dry-run) and **Show me** visual overlays.
+  - **Whole PC Screen** (Windows): watches and controls your real desktop in **Use my mouse** mode with Z-order masking that blacks out Relvark's own window and password managers automatically while keeping Chrome and other foreground apps visible and clickable.
+- **New:** **Pilot safety gates, phone control & MCP integration.** Hard-blocked on terminals, Run/Power-User shortcuts (`Win+R`, `Win+X`, `Ctrl+Shift+Esc`), password managers, secret fields, and Relvark's own window. Confirmations for sends and deletes are on by default; payments, approvals, close shortcuts, Windows key chords, and unrequested external sites always ask for your OK. Press **Esc twice** or **Stop** from your PC or Phone anytime to halt immediately. Adds **App notes**, saved **Routines**, **Six Clocks** latency telemetry, and **19 MCP tools** (`relvark_pilot`).
+- **Improved:** Fast pre-compiled Windows desktop helper (`PilotHost.exe`), auto-selection of your best connected AI model with a live model switcher in the Pilot header, one-click screen-sharing and mouse-control consent prompts, and instant preview-to-run actions.
+
 ## 2026.12.28.2 — December 28, 2026
 
 - **Improved:** **Full multi-provider model coverage.** Added Antigravity **Helium**, **Hydrogen**, **Carbon**, and **Sonnet** as Chat/Chief leads and active build/review/research/vision workers alongside Neon, Opus, and Argon.
