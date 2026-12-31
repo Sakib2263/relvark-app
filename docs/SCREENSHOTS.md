@@ -9,8 +9,13 @@ One window for the whole team: what is running, waiting and done, plus quick act
 
 ![Home, light theme](../assets/shots/home-light.png)
 
+## Live map
+Who leads, which models work, what is being tested and what came back.
+
+![Live map](../assets/shots/live-map-dark.png)
+
 ## Jobs
-Every job with its worker, state and time. Retry or cancel from the same row.
+Active jobs with their worker, state and time. Retry or cancel from the same row. Filters show all, finished and failed ones.
 
 ![Jobs](../assets/shots/jobs-dark.png)
 
@@ -25,6 +30,6 @@ Providers grouped in one list, connected and best ones first, with one line for 
 ![AI models](../assets/shots/ai-models-dark.png)
 
 ## Chat
-Ask the team, pick plan or act mode, and watch it think.
+Chat talks and plans. Build does the work. Pick the model next to it.
 
 ![Chat](../assets/shots/chats-dark.png)

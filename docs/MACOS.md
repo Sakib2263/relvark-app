@@ -3,7 +3,7 @@
 **Works on:** Macs with Apple Silicon (M1 or newer), macOS 13 or newer. An Intel version is not available yet.
 
 ## Install
-1. Download **`Relvark-<version>-arm64.dmg`** from the [Mac release](../../../releases/tag/mac-v2026.12.23.6).
+1. Download **`Relvark-<version>-arm64.dmg`** from the [Mac release](../../../releases/tag/mac-v2026.12.31.4).
 2. Open it and drag **Relvark** onto **Applications**.
 3. Open Relvark from Applications. macOS says it can't check the app, because this beta is not signed with Apple yet. Click **Done**.
 4. Open **System Settings > Privacy & Security**, scroll down and click **Open Anyway** next to Relvark. You do this once.
@@ -42,6 +42,8 @@ Quit stops everything, including running jobs.
 
 ## Known limits of this beta
 - Claude's 5-hour and weekly limits show "?" on a Mac. Tokens used are still counted.
+- Relvark Pilot works in its own browser window. Controlling the whole screen is not available on a Mac yet.
+- One-click start of a Google Colab GPU is not in the Mac app yet. You can still paste the block from a running notebook.
 - Git needs Apple's command line tools, and ffmpeg needs Homebrew. Setup tells you what to do.
 - macOS may ask again for access to Documents or Desktop after an update, because the app is not signed yet.
 

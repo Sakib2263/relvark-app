@@ -1,5 +1,13 @@
 # What's new
 
+## 2026.12.31.4 (Mac) — December 31, 2026
+
+- **New:** the Mac app now has everything from the Windows and Linux versions 2026.12.25.3 to 2026.12.31.1, listed below. Highlights: the live map, the Chief, Chat and Build, a browser beside the chat, Pilot in its own browser window, connected services, and skills as `.md` files.
+- **Fixed:** free models are no longer left out for 20 minutes after a start because of a false "limit reached".
+- **Fixed:** when an account does not offer a model, the Chief shows the reason and goes on with the next one.
+- **Fixed:** files that a Git pull brings in while a job runs are no longer put back to their older version.
+- **Known limits:** Pilot cannot control the whole screen on a Mac yet, and one-click start of a Google Colab GPU is not in the Mac app yet.
+
 ## 2026.12.31.1 — December 31, 2026
 
 - **New:** **Interactive AI Swarm Live Map & Live Model Comms.** Watch main agents dispatch parallel workers, spawn nested subagents, run bidirectional QA/iteration loops with animated travelling packets, and report results back on a full-width spatial Swarm Canvas — complete with live speech bubbles, cross-panel hover spotlighting, a side-by-side two-way **Model comms** conversation feed, live GPU status (`Local AI` / `ComfyUI` / `Idle`), filterable worker roster, outputs/screenshot timeline with lightbox previews, and job cancel/restart controls.
