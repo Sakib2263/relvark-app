@@ -22,6 +22,9 @@ Relvark works in **two modes** out of the box:
 1. Open **Relvark**.
 2. Go to **Setup > Use Relvark from your AI apps**.
 3. Click **Connect** next to any installed agent. On Windows, quit Claude Desktop from its tray icon first.
+
+   ![Setup screen: 1 Setup, 2 Connect, 3 Copy settings](../assets/guide/guide-2-connect-app.png)
+
 4. Quit that agent fully and open it again. It then has the `relvark_` tools.
 5. Give it the message from [Start here](../README.md#start-here). The [page for agents](FOR-AGENTS.md) tells it when and how to hand work over.
 
@@ -100,7 +103,7 @@ Every release ships `plugin.json` and `mcp_config.json` in the install folder. T
 | `relvark_jobs` | List recent jobs filtered by status |
 | `relvark_cancel_job` | Cancel a queued or running job cleanly |
 | `relvark_models` | List configured providers, free/paid workers, and health status |
-| `relvark_plan_vet` | Run a cross-vendor read-only plan review before coding |
+| `relvark_plan_vet` | Check a plan of several jobs for mistakes before you send them. Uses no model |
 | `relvark_chief` | Find projects, skills, tools, models and documents on this computer |
 | `relvark_browser` | A real browser page that the user and the model both see and use |
 | `relvark_pilot` | Do steps on a website, with previews and confirmations; on Windows also on the whole screen |
@@ -118,5 +121,5 @@ Every release ships `plugin.json` and `mcp_config.json` in the install folder. T
 ## Privacy & Security
 
 - Relvark MCP runs **100% locally over stdio** on your machine — no external Relvark cloud or telemetry.
-- API keys stay in your local `config/keys.env` and are never printed into MCP tool responses.
+- API keys stay in the `secrets` folder of Relvark on your computer and are never printed into MCP tool responses.
 - You can disconnect any agent cleanly at any time with `relvark-mcp --disconnect <app|all>` or from **Setup > Use Relvark from your AI apps**.

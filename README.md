@@ -28,10 +28,16 @@ Relvark turns the AI accounts you have, free ones included, into a team. A stron
 
 ## Start here
 1. **[Install Relvark](#get-it)** and open it.
-2. **Connect one AI** in **AI models**: sign in to an account you have, or add a free key. One is enough to start. With two or three, work goes on when one reaches its limit.
+2. **Connect one AI.** Open **AI models** (1). Press **Sign in** (2) for an account you have, or **Add key** (3) for a free key. One is enough to start. With two or three, work goes on when one reaches its limit.
+
+   <img alt="AI models screen: 1 marks AI models in the side bar, 2 the Sign in button, 3 the Add key button" src="assets/guide/guide-1-connect-ai.png" width="820">
+
 3. **Choose where you want to work:**
    - **In Relvark:** press **New chat**, pick a project folder and say what you want.
-   - **In the AI app you already use:** open **Setup > Use Relvark from your AI apps** and press **Connect**. Then quit that app fully and open it again.
+   - **In the AI app you already use:** open **Setup** (1), find **Use Relvark from your AI apps** and press **Connect** (2). Then quit that app fully and open it again. Your app is not in the list? **Copy settings** (3) works for any other app with MCP.
+
+   <img alt="Setup screen: 1 marks Setup in the side bar, 2 the Connect button next to an AI app, 3 the Copy settings button" src="assets/guide/guide-2-connect-app.png" width="820">
+
 4. **Give your agent this message** (only if you work in your own AI app):
 
 ```text
