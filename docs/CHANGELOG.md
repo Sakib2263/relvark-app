@@ -1,5 +1,13 @@
 # What's new
 
+## 2026.12.31.1 — December 31, 2026
+
+- **New:** **Interactive AI Swarm Live Map & Live Model Comms.** Watch main agents dispatch parallel workers, spawn nested subagents, run bidirectional QA/iteration loops with animated travelling packets, and report results back on a full-width spatial Swarm Canvas — complete with live speech bubbles, cross-panel hover spotlighting, a side-by-side two-way **Model comms** conversation feed, live GPU status (`Local AI` / `ComfyUI` / `Idle`), filterable worker roster, outputs/screenshot timeline with lightbox previews, and job cancel/restart controls.
+- **Fixed:** **Background service auto-restart & seamless window recovery.** Fixed the tray watchdog and launcher so a hung server releases its port cleanly (with a 2-check safety guard on busy PCs), restarts automatically on the same port and sign-in token without locking out after 3 failures, stays alive across WSL2 updates, and automatically refreshes open Relvark windows once the service is back.
+- **New:** **User-granted PC folder access & local ComfyUI workflows.** Grant project-scoped or PC-wide folder access directly from Chat Options, and run saved ComfyUI image/video workflows via `relvark_comfy_workflow` with automatic GPU VRAM handoff and Local AI auto-resume.
+- **Improved:** **Python-only worker engine.** Removed the legacy Classic (`relay.sh`) engine and toggle across Windows, macOS, and Linux/WSL.
+- **Fixed:** **Google Colab Burst watchdog & connection diagnostics.** Fixed the Colab watchdog `NameError` (`IDLE_SHUTDOWN_MINUTES`), aligned default Colab burst port to `8091` (avoiding Local AI's `8090` collision), and added clear inline diagnostics in Colab Burst when an endpoint does not answer.
+
 ## 2026.12.29.5 — December 29, 2026
 
 - **New:** **Persistent Auto-approve toggle in Relvark Pilot.** Flip **Auto-approve** right in the Pilot header (PC owner only, saved across restarts — never settable by models or phones) to skip confirmation prompts for clicks, opens, sends, deletes, payments, approvals, and close shortcuts while keeping every hard-block active. Turning Auto-approve off cleanly restores confirmations, pauses Drive permission, and resets screenshot consent.
