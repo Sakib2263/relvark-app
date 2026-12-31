@@ -20,8 +20,12 @@ Relvark works in **two modes** out of the box:
 ## Option 1: One-Click Connect (Inside Relvark)
 
 1. Open **Relvark**.
-2. Go to **Settings -> Connect AI apps** (or **Skills & tools -> MCP servers & plugins**).
-3. Click **Connect** next to any installed agent. Restart that agent once to load the `relvark` tools.
+2. Go to **Setup > Use Relvark from your AI apps**.
+3. Click **Connect** next to any installed agent. On Windows, quit Claude Desktop from its tray icon first.
+4. Quit that agent fully and open it again. It then has the `relvark_` tools.
+5. Give it the message from [Start here](../README.md#start-here). The [page for agents](FOR-AGENTS.md) tells it when and how to hand work over.
+
+Another app that is not in the list? Press **Copy settings** there and paste them into that app's MCP settings.
 
 On a Mac this is the way to connect.
 
@@ -35,7 +39,7 @@ relvark --connect all
 # Connect a single app
 relvark --connect cursor
 
-# Verify the MCP server & list all 18 tools
+# Verify the MCP server & list all 20 tools
 relvark-mcp --check
 
 # Print ready-to-paste JSON for any custom MCP client
@@ -52,9 +56,9 @@ Inside your install folder (`%LOCALAPPDATA%\Relvark` by default):
 
 ## Native Antigravity Plugin (Lead + All Workers)
 
-Connecting **Antigravity** (from **Settings -> Connect AI apps**, `relvark --connect antigravity`, or `relvark-mcp --connect antigravity`) installs Relvark as a first-class native **Antigravity Plugin** under `~/.gemini/config/plugins/relvark/` (on Windows + WSL, it automatically installs to your Windows `%USERPROFILE%\.gemini\config\plugins\relvark\` using native Windows Python):
+Connecting **Antigravity** (from **Setup > Use Relvark from your AI apps**, `relvark --connect antigravity`, or `relvark-mcp --connect antigravity`) installs Relvark as a first-class native **Antigravity Plugin** under `~/.gemini/config/plugins/relvark/` (on Windows + WSL, it automatically installs to your Windows `%USERPROFILE%\.gemini\config\plugins\relvark\` using native Windows Python):
 
-- **MCP Server (`relvark`):** Exposes all 18 tools (including `relvark_chief`, `relvark_browser`, `relvark_services`, `relvark_service_use`, and `effort` routing on `relvark_submit_job`) with `relvark_status`, `relvark_models`, `relvark_submit_job`, `relvark_job`, and `relvark_jobs` eager-loaded for instant Lead orchestration, plus live session heartbeats for the Live Map.
+- **MCP Server (`relvark`):** Exposes all 20 tools (including `relvark_chief`, `relvark_browser`, `relvark_services`, `relvark_service_use`, and `effort` routing on `relvark_submit_job`) with `relvark_status`, `relvark_models`, `relvark_submit_job`, `relvark_job`, and `relvark_jobs` eager-loaded for instant Lead orchestration, plus live session heartbeats for the Live Map.
 - **Lead Rules (`rules/AGENTS.md`) & Skill (`skills/relvark-lead/SKILL.md`):** Teaches Antigravity models how to inspect live workers (`relvark_models`), route tasks by kind or explicit provider (`codex`, `claude`, `opencode:free2`, `opencode:local`, `ask:home`, `ask:groq`), isolate edits (`isolate: true`), poll in batches (`relvark_job(ids=[...])`), and call Local AI, ComfyUI SDXL, and web search directly.
 - **Clean Toggle:** Manage or toggle the entire bundle as a single plugin inside Antigravity's **Customizations / Plugins** panel.
 
@@ -97,6 +101,12 @@ Every release ships `plugin.json` and `mcp_config.json` in the install folder. T
 | `relvark_cancel_job` | Cancel a queued or running job cleanly |
 | `relvark_models` | List configured providers, free/paid workers, and health status |
 | `relvark_plan_vet` | Run a cross-vendor read-only plan review before coding |
+| `relvark_chief` | Find projects, skills, tools, models and documents on this computer |
+| `relvark_browser` | A real browser page that the user and the model both see and use |
+| `relvark_pilot` | Do steps on a website, with previews and confirmations; on Windows also on the whole screen |
+| `relvark_services` | List the services the user connected, such as Notion, Google Drive or Canva |
+| `relvark_service_use` | Use one tool of a connected service |
+| `relvark_comfy_workflow` | List or run saved local ComfyUI workflows |
 | `relvark_local_status` | Inspect local AI hardware, installed GGUF models, and running llama-server status |
 | `relvark_local_download` | Track, pause, resume, or start Hugging Face GGUF downloads into any folder |
 | `relvark_local_test` | Benchmark local AI token speed, tool calling, and free VRAM/RAM |
@@ -109,4 +119,4 @@ Every release ships `plugin.json` and `mcp_config.json` in the install folder. T
 
 - Relvark MCP runs **100% locally over stdio** on your machine — no external Relvark cloud or telemetry.
 - API keys stay in your local `config/keys.env` and are never printed into MCP tool responses.
-- You can disconnect any agent cleanly at any time with `relvark-mcp --disconnect <app|all>` or from **Settings -> Connect AI apps**.
+- You can disconnect any agent cleanly at any time with `relvark-mcp --disconnect <app|all>` or from **Setup > Use Relvark from your AI apps**.

@@ -24,7 +24,7 @@ Relvark is the same app with a new name.
 1. In **Setup**, install the AI tools you want. Tools you already have are found by themselves.
 2. In **AI models**, sign in to an account you have, or add a free key. Connected models then show up in Chat.
 3. New to Relvark? See [your first 10 minutes](GETTING-STARTED.md).
-4. Want to work from Claude, Codex or Antigravity instead? Use **Settings > Connect AI apps**.
+4. Want to work from Claude, Codex or Antigravity instead? Open **Setup > Use Relvark from your AI apps** and press **Connect**.
 
 ## The menu bar icon
 <p align="center"><img alt="Green hexagon: ready. Blue: jobs are running. Outline: paused or starting. Red triangle: needs you, open the menu to see what" src="../assets/mac-menu-bar.svg" width="900"></p>

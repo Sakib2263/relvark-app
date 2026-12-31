@@ -19,18 +19,18 @@ More connected AIs means more work gets done when one reaches its limit. Two or 
 ## 2. Try a small task (5 minutes)
 1. Make a new project, or add a folder you have. Start with one you can afford to break, or one saved in Git.
 2. Open a chat in it and pick a model.
-3. Choose how much it may do: **Plan** only thinks, **Act** makes the change, **Auto** makes a plan and then carries it out.
+3. Choose **Chat** or **Build**. Chat talks and plans, and asks before it changes anything. Build does the work and tests it.
 4. Ask for something small with a clear end. For example: *"Add a dark mode switch to the settings page and test that it is remembered."*
 
 Good tasks say **what**, **where** and **how you will know it works**. That last part becomes the test.
 
 ## 3. Watch it work (2 minutes)
-- **Jobs** shows each job, the model on it and its test. Open one to see every try.
+- **Dashboard > Jobs** shows each job, the model on it and its test. Open one to see every try.
 - A red try is normal. The next model gets the job by itself.
 - **Usage** shows what each AI has left.
 
 ## Then
-- **Work from Claude, Codex, Antigravity or Cursor:** Settings > **Connect AI apps** > **Connect**, then restart that app. Tell it: *"Use Relvark for the small jobs."* See the [guide](MCP.md).
+- **Work from Claude, Codex, Antigravity or Cursor:** **Setup > Use Relvark from your AI apps** > **Connect**. Quit that app fully and open it again. Then give it the message from [Start here](../README.md#start-here), so it knows what to hand over and how.
 - **Use it from your phone:** Settings > **Phone access**.
 - **Save your best model:** keep it for planning and hard problems. Let Relvark pick the rest.
 

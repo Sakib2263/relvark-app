@@ -29,7 +29,7 @@ And the other side: many of those jobs were small, and only about 1 in 5 free co
 
 **ZCode (Z.ai).** A free desktop app made around the GLM models, with a goal mode that looks after each round whether the goal is reached, helpers and phone control. Best if GLM is your main model. Relvark mixes companies in one job, so the model that checks need not be the model that wrote it.
 
-**Claude Code and Codex.** The strongest at hard work, and in Relvark they stay in the lead. You can also stay in them: press **Connect** in Settings, and they hand small jobs to Relvark and get short results back. That also keeps their own chat shorter.
+**Claude Code and Codex.** The strongest at hard work, and in Relvark they stay in the lead. You can also stay in them: press **Connect** in **Setup > Use Relvark from your AI apps**, and they hand small jobs to Relvark and get short results back. That also keeps their own chat shorter.
 
 ## Use the tool directly when
 - you have one plan and never reach its limit;

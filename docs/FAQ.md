@@ -30,6 +30,9 @@ You can, and Relvark works together with them. It adds the change to another AI 
 **I am new. What do I need?**
 One AI. Open **AI models** and sign in to one you have, or add one free key. Everything else in Setup is marked "Optional".
 
+**My AI app is connected but does not use Relvark.**
+Quit the app fully (on Windows from its tray icon, on a Mac with Cmd+Q) and open it again. Then give it the message from [Start here](../README.md#start-here). If it has no tools that start with `relvark_`, press **Remove** and **Connect** again in **Setup > Use Relvark from your AI apps**.
+
 **Which file for Linux?**
 The AppImage runs everywhere; the .deb is for Ubuntu, Debian and Mint. See the [Linux guide](LINUX.md).
 
@@ -37,7 +40,7 @@ The AppImage runs everywhere; the .deb is for Ubuntu, Debian and Mint. See the [
 Setup > This PC > **Install basics** installs Git. Then try again.
 
 **A job failed. What now?**
-Open it in Jobs to see each try, the check result and why it stopped. Limits and sign-in problems move the job to the next model by itself.
+Open it in **Dashboard > Jobs** to see each try, the check result and why it stopped. Limits and sign-in problems move the job to the next model by itself.
 
 **How do I use it from my phone?**
 Settings (top right) > Phone access. Install Tailscale on the PC and the phone with the same account, press Turn on phone access and scan the QR code.

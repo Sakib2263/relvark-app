@@ -17,7 +17,7 @@ One lead AI plans. Free and low-cost AIs do the typing. Tests check every result
 </div>
 
 <p align="center"><b>Windows 10/11 (64-bit), macOS 13+ (Apple Silicon) and Linux (64-bit).</b> Beta, free for personal use. No admin rights needed.<br>
-<a href="#get-it">Install</a> · <a href="docs/GETTING-STARTED.md">First 10 minutes</a> · <a href="docs/MACOS.md">Mac guide</a> · <a href="docs/MCP.md">Use it inside Claude, Codex and others</a> · <a href="docs/WHY.md">Why Relvark?</a> · <a href="docs/FAQ.md">Questions</a> · <a href="docs/CHANGELOG.md">What's new</a></p>
+<a href="#start-here"><b>Start here</b></a> · <a href="#get-it">Install</a> · <a href="docs/GETTING-STARTED.md">First 10 minutes</a> · <a href="docs/MACOS.md">Mac guide</a> · <a href="docs/MCP.md">Use it inside Claude, Codex and others</a> · <a href="docs/FOR-AGENTS.md">For your AI agent</a> · <a href="docs/WHY.md">Why Relvark?</a> · <a href="docs/FAQ.md">Questions</a> · <a href="docs/CHANGELOG.md">What's new</a></p>
 
 ## What it is
 You probably use one AI for everything. It plans, it types, it checks itself, and in the middle of the work it says you reached your limit.
@@ -26,16 +26,45 @@ Relvark turns the AI accounts you have, free ones included, into a team. A stron
 
 <p align="center"><img alt="What happens to one task: one AI alone stops at its limit; with Relvark a failed test moves the job to the next model until the test passes" src="assets/one-job.svg" width="900"></p>
 
+## Start here
+1. **[Install Relvark](#get-it)** and open it.
+2. **Connect one AI** in **AI models**: sign in to an account you have, or add a free key. One is enough to start. With two or three, work goes on when one reaches its limit.
+3. **Choose where you want to work:**
+   - **In Relvark:** press **New chat**, pick a project folder and say what you want.
+   - **In the AI app you already use:** open **Setup > Use Relvark from your AI apps** and press **Connect**. Then quit that app fully and open it again.
+4. **Give your agent this message** (only if you work in your own AI app):
+
+```text
+Relvark is connected to you as a set of tools that start with relvark_. Use it as your worker team.
+First call relvark_status and relvark_models, and tell me which workers are ready.
+You plan, decide and check. Hand small, separate jobs to Relvark with relvark_submit_job. Give each job
+its goal, the project folder, the files it may change, a check command, and isolate=true for edits.
+Then call relvark_job with the open ids and wait_s=50. Read the check output and look at the changes yourself.
+Do very small changes yourself. Never put passwords or keys in a job.
+```
+
+The plugin tells your agent much of this by itself, but some apps pass little of it on, so the message helps. To keep it for every chat, put it in your project's `AGENTS.md` or `CLAUDE.md`. The long version, with an example job, is the [page for agents](docs/FOR-AGENTS.md): you can give your agent that link too.
+
+**What changes compared with one agent alone**
+
+| One agent alone | The same agent with Relvark |
+|---|---|
+| Small and hard work use up the same plan | Small jobs can go to free models; your plan is kept for thinking |
+| One thing after the other, in one long chat | Separate jobs run side by side, and only a short result comes back |
+| It stops at the limit | The next connected AI takes the job |
+| "Done" is what the model says | The job's test has to pass |
+
+It is not better at everything. For one hard problem that you want to talk through, or work that you cannot test, [use the tool directly](docs/WHY.md#use-the-tool-directly-when).
+
 ## What's new
 **2026.12.31.4 for Mac, 2026.12.31.1 for Windows and Linux** ([all changes](docs/CHANGELOG.md)). The Mac is level with the other two again.
 
 - **Live map.** See which AI leads, which models work for it, what is being tested and what came back.
+- **Relvark Pilot.** Say in plain words what to do on a website, and it does it in its own browser window. On Windows it can also use the whole screen. It asks before it sends, buys or deletes, unless you switch on **Auto-approve**. **Esc twice** stops it.
+- **More models.** More Gemini models through Antigravity, Claude Code as a worker, and more free ones.
+- **Connected services.** Sign in once to Notion, Google Drive, Canva, GitHub and others, and every model can use them.
 - **Folder access and ComfyUI.** Allow a folder for one project or the whole computer, and run your saved image and video workflows.
-- **Comes back by itself.** After a restart, open windows connect again without your help.
 - **Free models stay in play (Mac).** A false "limit reached" after a start no longer leaves them out for 20 minutes.
-- **Relvark Pilot (built-in browser & desktop assistant + persistent Auto-approve).** Tell Pilot what to do in plain words or hold-to-talk voice (`Ctrl+Space`). Use **Built-in Browser** on every system to open and interact with websites **In the background** without taking over your mouse, or **Whole PC Screen** on Windows with **Use my mouse** to open apps and control your real desktop — plus **Preview** (touches nothing) and **Show me** visual overlays. Flip **Auto-approve** in the header (PC owner only, saved across restarts) to skip confirmation prompts while keeping hard-blocks intact.
-- **Safety-first controls & 19 MCP tools.** Hard-blocked on terminals, Windows Start/Search and system shortcuts, password managers, secret fields, system power/permission prompts, executable links, and Relvark's own window (blacked out automatically in screenshots). With Auto-approve off (the default), confirmations for sends and deletes are on by default, and payments, approvals, close shortcuts, and unrequested external sites always ask. Press **Esc twice** or **Stop** from your PC or Phone anytime. Includes App notes, saved Routines, Six Clocks telemetry, and `relvark_pilot` for connected AI apps.
-- **Full multi-provider model optimization & Live map.** Antigravity **Helium**, **Hydrogen**, **Carbon**, and **Sonnet** alongside **Neon**, **Opus**, and **Argon**; native **Claude CLI** (`opus`/`sonnet`/`haiku`); OpenCode Zen free **Nemotron 3.5 Super VL** & **Lightning**; smart effort defaults; connected services (Notion, Google Drive, Canva, GitHub, Netlify); and a live map across every active chat and AI app.
 
 ## Who it's for
 | Good fit | Why |
@@ -54,7 +83,7 @@ Relvark turns the AI accounts you have, free ones included, into a team. A stron
 1. You ask in a chat. The lead AI turns it into small jobs, each with a test.
 2. Each job goes to the free or low-cost model that does that kind of work best.
 3. The test runs. If it fails, the next model tries.
-4. You see every step in Jobs and get a note when something needs you.
+4. You see every step in **Dashboard > Jobs** and get a note when something needs you.
 
 **The logo tells you what is going on:**
 
@@ -67,7 +96,7 @@ Relvark turns the AI accounts you have, free ones included, into a team. A stron
 ## Two ways to use it
 <p align="center"><img alt="Two ways to use Relvark" src="assets/two-ways.svg" width="900"></p>
 
-- **Inside the AI app you already use.** Claude Desktop, Claude Code, Codex, Antigravity, OpenCode or Cursor stays your lead. Press **Connect** in **Settings > Connect AI apps**, and it can hand jobs to Relvark. See the [guide](docs/MCP.md).
+- **Inside the AI app you already use.** Claude Desktop, Claude Code, Codex, Antigravity, OpenCode or Cursor stays your lead. Press **Connect** in **Setup > Use Relvark from your AI apps**, and it can hand jobs to Relvark. See the [guide](docs/MCP.md) and the [page for your agent](docs/FOR-AGENTS.md).
 - **On its own.** Chat, projects, jobs and sign-ins in the Relvark window.
 
 ## What it can do for you
@@ -89,7 +118,7 @@ Relvark turns the AI accounts you have, free ones included, into a team. A stron
 | **The Chief & Live map** | One chat for all projects with persistent model/effort choices, multi-project messages, and a live map showing every active chat across Relvark, Antigravity, Claude Code, Codex, and MCP-connected Claude Desktop sessions. |
 | **Background jobs** | Jobs run side by side in isolated worktrees with pre-merge undo snapshots, repeat-loop early stop, and native Claude, Codex, Antigravity, OpenCode, Local AI, and Google Colab workers. |
 | **Tests that decide** | A model saying "done" is not enough. The test has to pass. Read-only jobs on Linux/WSL cannot modify your files. |
-| **19 tools for your AI app** | Claude, Codex, Antigravity, and others can send jobs (with effort routing), follow them, check a plan, use connected services (Notion, Drive, Canva, GitHub), search the web, use the browser and Pilot, make images, and run local models through Relvark. |
+| **20 tools for your AI app** | Claude, Codex, Antigravity, and others can send jobs (with effort routing), follow them, check a plan, use connected services (Notion, Drive, Canva, GitHub), search the web, use the browser and Pilot, make images, and run local models through Relvark. |
 | **Skills** | A skill teaches the AI your way of doing something. Add your own as a plain `.md` file (or a zip) and switch them on or off. The app comes without skills today. |
 | **Local AI** | Suggests models that fit your computer, downloads and runs them, and unloads them when idle. |
 | **Usage and cost** | Limits, tokens, cost and success rate per model and per day, collected all day and kept on your computer. |
@@ -235,7 +264,7 @@ The previous version stays on the Releases page if you ever need to go back. Uni
 - Claude's 5-hour and weekly limits show "?" on a Mac. Tokens are still counted.
 - On a Mac, Pilot works in its own browser window, not on the whole screen.
 
-[Requirements](docs/REQUIREMENTS.md) · [First 10 minutes](docs/GETTING-STARTED.md) · [Mac guide](docs/MACOS.md) · [Linux guide](docs/LINUX.md) · [Connect AI apps](docs/MCP.md) · [Questions and fixes](docs/FAQ.md) · [Findings](docs/FINDINGS.md) · [What's new](docs/CHANGELOG.md)
+[Requirements](docs/REQUIREMENTS.md) · [First 10 minutes](docs/GETTING-STARTED.md) · [Mac guide](docs/MACOS.md) · [Linux guide](docs/LINUX.md) · [Connect AI apps](docs/MCP.md) · [For your AI agent](docs/FOR-AGENTS.md) · [Questions and fixes](docs/FAQ.md) · [Findings](docs/FINDINGS.md) · [What's new](docs/CHANGELOG.md)
 
 ## Licence
 Free for personal and other noncommercial use under the PolyForm Noncommercial License 1.0.0 ([LICENSE](LICENSE)).
